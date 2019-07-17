@@ -1,3 +1,5 @@
+# prefixed with `/api/v1/foods`
+
 ## GET `/`
 
 Returns a master list of movies
