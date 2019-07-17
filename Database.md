@@ -1,13 +1,14 @@
 # Database
 
 ## movies table:
-* id - integer
-* title - string
-* IMDB key - ??
-* isTopPick - boolean (for home page recommendations)
+
+|    id    |   title  | IMDB_key | isTopPick|
+| ---------| ---------| ---------| ---------|
+| integer  |  string  |   ????   |  boolean |
+
 
 ## tests table
-* id - integer
-* movie_id - integer
-* test type - e-num
-* pass/fail - boolean
+
+|    id    | movie_id | test_type| pass/fail|
+| ---------| ---------| ---------| ---------|
+| integer  |  integer |   e-num  |  boolean |
