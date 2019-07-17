@@ -1,4 +1,4 @@
-Sprint 1
+# Sprint 1
 
 1. As a user I want to see recommendations of movies on a home page.
 2. As a user I want to be able to see a description for each of the tests.
