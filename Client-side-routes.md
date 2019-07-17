@@ -1,10 +1,10 @@
-## `/`
+### `/`
 Shows `Home` component with the `Header` (which includes the `NavBar`) and the `CheckList` component down the right hand side
 
-## `/movies/:id`
+### `/movies/:id`
 Shows `Movie` component of a particular movie
 
-## `/movies/list`
+### `/movies/list`
 Shows `List` component with all movie results
 
 ### `/movies/list/:page`
