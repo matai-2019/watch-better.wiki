@@ -1,5 +1,5 @@
-## GET `/`
+### GET `/`
 
-## GET `/:id`
+### GET `/:id`
 
-## GET `/list`
+### GET `/list`
