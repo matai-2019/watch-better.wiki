@@ -1,1 +1,5 @@
-est
+## GET `/`
+
+## GET `/:id`
+
+## GET `/list`
