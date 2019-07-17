@@ -1,4 +1,4 @@
-## GET /
+## GET `/`
 
 Returns a master list of movies
 ```js
@@ -17,7 +17,7 @@ Returns a master list of movies
 ]
 ```
 
-## GET /:id
+## GET `/:id`
 
 Returns an object containing details of a movie by ID
 
