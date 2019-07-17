@@ -1,4 +1,4 @@
-## prefixed with `/api/v1/foods`
+## prefixed with `/api/v1`
 
 ## GET `/`
 
