@@ -1,5 +1,6 @@
-### GET `/`
+### `/`
+Shows `Home` component with the `Header` (which includes the `NavBar`)
 
-### GET `/:id`
+### `/:id`
 
-### GET `/list`
+### `/list`
