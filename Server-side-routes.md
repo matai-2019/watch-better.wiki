@@ -7,13 +7,11 @@ Returns a master list of movies
 [
   {
     "id": 1,
-    "title": "string",
-    "???": ?
+    "title": "string"
   },
   {
     "id": 2,
-    "title": "string",
-    "???": ?
+    "title": "string"
   },
   ...
 ]
@@ -56,7 +54,8 @@ Returns an object containing details of a movie by ID
             "name": "Brad Pitt",
             "order": 1,
             "profile_path": "/kU3B75TyRiCgE270EyZnHjfivoq.jpg"
-        }
+        },
+        ...
     ]
 }
 ```
