@@ -2,7 +2,7 @@
 
 ## movies table:
 
-|    id    |   title  | IMDB_key | isTopPick|
+|    id    |   title  | external_movie_key | recommended|
 | ---------| ---------| ---------| ---------|
 | integer  |  string  |   ????   |  boolean |
 
