@@ -13,7 +13,7 @@ e.g:
 
 1. Check that your work is fully tested. You didn't forget to write tests, did you?
 1. `git pull origin development` into your branch. 
-1. Handle any merge conflicts, **CHECK ALL TESTS ARE *PASSING* ** BEFORE YOU push your branch to GitHub.
+1. Handle any merge conflicts, **CHECK ALL TESTS ARE PASSING** BEFORE you push your branch to GitHub.
 1. Create a **Pull Request** (the branches selected by default should be correct) of your current branch into `development`.
 1. Add `Closes #[issue-number]` to the PR comments as well as any other comments the Reviewer will need to know about.
 1. Select the PR reviewer(s) as a **Reviewer**, and make yourself an **Assignee**.  
