@@ -12,7 +12,7 @@ Initial state and overall structure:
           {
             testType: '', // string
             result: '' // number
-          }
+          }, ...
         ], // array of objects
       image: '', // string
       rating: '' // number
